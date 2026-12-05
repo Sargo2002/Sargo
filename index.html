@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Developer</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background-color: #0f172a;
+            color: #f8fafc;
+            line-height: 1.6;
+            padding: 40px 20px;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        /* Header Section */
+        header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+        .badge {
+            display: inline-block;
+            background: #1e293b;
+            color: #38bdf8;
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            margin-bottom: 12px;
+        }
+        h1 { font-size: 2.5rem; margin-bottom: 10px; }
+        .bio { color: #94a3b8; max-width: 600px; margin: 0 auto 20px; }
+        .social-links a {
+            color: #38bdf8;
+            text-decoration: none;
+            margin: 0 12px;
+            font-weight: 600;
+        }
+        .social-links a:hover { text-decoration: underline; }
+
+        /* Projects Section */
+        .section-title {
+            font-size: 1.5rem;
+            margin-bottom: 20px;
+            border-bottom: 1px solid #1e293b;
+            padding-bottom: 10px;
+        }
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+        .project-card {
+            background: #1e293b;
+            border: 1px solid #334155;
+            border-radius: 12px;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: transform 0.2s ease;
+        }
+        .project-card:hover {
+            transform: translateY(-4px);
+            border-color: #38bdf8;
+        }
+        .project-card h3 {
+            font-size: 1.25rem;
+            margin-bottom: 8px;
+            color: #f8fafc;
+        }
+        .project-card p {
+            color: #94a3b8;
+            font-size: 0.95rem;
+            margin-bottom: 15px;
+        }
+        .tech-stack {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+            margin-bottom: 15px;
+        }
+        .tech-tag {
+            background: #0f172a;
+            color: #38bdf8;
+            font-size: 0.75rem;
+            padding: 4px 10px;
+            border-radius: 6px;
+        }
+        .card-links {
+            display: flex;
+            gap: 15px;
+        }
+        .card-links a {
+            color: #f8fafc;
+            background: #0284c7;
+            text-decoration: none;
+            padding: 6px 12px;
+            border-radius: 6px;
+            font-size: 0.85rem;
+            font-weight: 500;
+        }
+        .card-links a.secondary {
+            background: transparent;
+            border: 1px solid #475569;
+        }
+        .card-links a:hover { opacity: 0.9; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- আপনার পরিচয় -->
+        <header>
+            <span class="badge">Software Developer</span>
+            <h1>Hi, I'm [আপনার নাম]</h1>
+            <p class="bio">I build web and desktop applications, focusing on clean code and practical problem-solving. Here are some of my featured projects.</p>
+            <div class="social-links">
+                <a href="https://github.com/your-username" target="_blank">GitHub</a>
+                <a href="https://linkedin.com/in/your-username" target="_blank">LinkedIn</a>
+                <a href="mailto:your-email@example.com">Email Me</a>
+            </div>
+        </header>
+
+        <!-- প্রজেক্ট লিস্ট -->
+        <section>
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="projects-grid">
+
+                <!-- প্রজেক্ট ১ -->
+                <div class="project-card">
+                    <div>
+                        <h3>প্রজেক্ট ১-এর নাম</h3>
+                        <p>এই প্রজেক্টটি কী কাজ করে তার ১-২ লাইনের সংক্ষিপ্ত বিবরণ এখানে লিখুন।</p>
+                        <div class="tech-stack">
+                            <span class="tech-tag">Next.js</span>
+                            <span class="tech-tag">API</span>
+                        </div>
+                    </div>
+                    <div class="card-links">
+                        <a href="#" target="_blank">Live Demo</a>
+                        <a href="#" class="secondary" target="_blank">GitHub Code</a>
+                    </div>
+                </div>
+
+                <!-- প্রজেক্ট ২ -->
+                <div class="project-card">
+                    <div>
+                        <h3>প্রজেক্ট ২-এর নাম</h3>
+                        <p>এই প্রজেক্টটির মূল ফিচার বা উদ্দেশ্য সম্পর্কে ছোট করে লিখুন।</p>
+                        <div class="tech-stack">
+                            <span class="tech-tag">C++</span>
+                            <span class="tech-tag">SDL2</span>
+                        </div>
+                    </div>
+                    <div class="card-links">
+                        <a href="#" class="secondary" target="_blank">GitHub Code</a>
+                    </div>
+                </div>
+
+                <!-- প্রজেক্ট ৩ -->
+                <div class="project-card">
+                    <div>
+                        <h3>প্রজেক্ট ৩-এর নাম</h3>
+                        <p>এখানে আপনার অন্য কোনো ওয়েবসাইট, কম্পাইলার বা হার্ডওয়্যার প্রজেক্টের বিবরণ দিন।</p>
+                        <div class="tech-stack">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">SQL</span>
+                        </div>
+                    </div>
+                    <div class="card-links">
+                        <a href="#" target="_blank">Live Demo</a>
+                        <a href="#" class="secondary" target="_blank">GitHub Code</a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </div>
+</body>
+</html>
